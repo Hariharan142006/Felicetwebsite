@@ -1,0 +1,186 @@
+/* ═══ OUR BUSINESSES OVERVIEW ═══ */
+
+.page { min-height: 100vh; }
+
+/* Hero */
+.hero {
+  padding: 6rem 0 4rem;
+  background: radial-gradient(ellipse at 60% 0%, rgba(61,154,26,0.10) 0%, transparent 60%);
+  border-bottom: 1px solid var(--border);
+}
+
+
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 7rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin: 0.75rem 0 1.25rem;
+}
+
+.heroAccent {
+  background: linear-gradient(135deg, var(--accent), var(--accent-warm));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroSub {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 52ch;
+  line-height: 1.7;
+}
+
+/* Tiles Grid */
+.tilesSection { padding: 0; }
+
+.tilesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 420px;
+}
+
+.tile {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+}
+
+.tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20,34,16,0.75) 0%, rgba(20,34,16,0.30) 100%);
+  z-index: 1;
+  transition: background 0.5s;
+}
+
+.tile:hover::before {
+  background: linear-gradient(to top, rgba(20,34,16,0.88) 0%, rgba(var(--tile-accent-rgb), 0.20) 100%);
+}
+
+/* Base state */
+.tileBase {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  z-index: 2;
+  padding: 2rem;
+  transform: translateY(0);
+  transition: transform 0.45s var(--ease-smooth), opacity 0.35s;
+}
+
+.tile:hover .tileBase {
+  transform: translateY(20px);
+  opacity: 0;
+}
+
+/* Hover state */
+.tileHover {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.45s var(--ease-smooth);
+}
+
+.tile:hover .tileHover {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Shared tile elements */
+.tileIcon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  transition: transform 0.4s var(--ease-spring);
+}
+
+.tile:hover .tileIcon { transform: scale(1.15); }
+
+.tileTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.4rem;
+  transition: color 0.3s;
+}
+
+.tile:hover .tileTitle { color: var(--tile-accent, #fff); }
+
+.tileTagline {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+}
+
+.tileDesc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+  max-width: 32ch;
+}
+
+/* Highlight divider line on hover */
+.tileHover::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: var(--tile-accent, var(--accent));
+  border-radius: 0;
+  margin-bottom: 1rem;
+  
+}
+
+.tileBtn {
+  display: inline-block;
+  padding: 0.65rem 1.5rem;
+  border: 2px solid var(--tile-accent, #fff);
+  color: var(--tile-accent, #fff);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  border-radius: 0;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.tileBtn:hover {
+  background: var(--tile-accent);
+  color: #000;
+  
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tilesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tilesGrid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 320px;
+  }
+  .tile:hover .tileBase { transform: none; opacity: 0; }
+  .tileHover { opacity: 1; transform: none; }
+}

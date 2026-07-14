@@ -1,0 +1,490 @@
+/* ═══ INDUSTRIAL TOOLS — Precision Metallic Theme ═══ */
+
+.page {
+  --biz-accent: #f97316;
+  --biz-accent-light: rgba(249, 115, 22, 0.15);
+  --biz-accent-glow: rgba(249, 115, 22, 0.5);
+  --biz-bg: #f8fafc;
+  --biz-surface: #ffffff;
+  --biz-border: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  background: var(--biz-bg);
+  color: var(--text-primary);
+  font-family: 'Nunito Sans', 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* Precision Metallic Background */
+.page::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 50% 0%, rgba(249, 115, 22, 0.15) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ─── Hero ─── */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  margin-top: calc(-1 * var(--nav-height));
+  overflow: hidden;
+}
+
+.heroBg { 
+  z-index: 0 !important; 
+  filter: brightness(0.8) contrast(1.1) grayscale(0.2); 
+  mix-blend-mode: normal;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(248, 250, 252, 0.95) 0%, rgba(248, 250, 252, 0.4) 100%);
+  z-index: 1;
+}
+
+.blueprintGrid {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 3;
+}
+
+.heroLabel {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #111;
+  margin-bottom: 1rem;
+  background: var(--biz-accent);
+  padding: 0.4rem 1.2rem;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+.heroTitle {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3.5rem, 9vw, 11rem);
+  font-weight: 800;
+  line-height: 0.9;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-shadow: 4px 4px 0px var(--biz-border);
+}
+
+.heroSub {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 1.5rem;
+  font-weight: 600;
+  border-left: 3px solid var(--biz-accent);
+  padding-left: 1rem;
+}
+
+/* ─── Sections Base ─── */
+.section {
+  position: relative;
+  z-index: 1;
+  padding: 6rem 0;
+}
+
+/* ─── Our Role ─── */
+.roleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.roleImage {
+  position: relative;
+  height: 440px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 2px solid var(--biz-border);
+  box-shadow: 10px 10px 0px var(--biz-accent-glow);
+}
+
+.roleText h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+  margin: 0.75rem 0 1.25rem;
+  text-transform: uppercase;
+}
+
+.roleText p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+  font-size: 1.1rem;
+}
+
+/* ─── Products / Services ─── */
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.serviceCard {
+  background: var(--biz-surface);
+  border: 2px solid var(--biz-border);
+  border-radius: 4px;
+  padding: 2.5rem;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.serviceCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--biz-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.serviceCard:hover::before {
+  transform: scaleX(1);
+}
+
+.serviceCard:hover {
+  background: #f1f5f9;
+  transform: translateY(-5px);
+  border-color: var(--biz-accent);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.svcIcon { 
+  font-size: 2.5rem; 
+  display: block; 
+  margin-bottom: 1.25rem; 
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5));
+}
+
+.serviceCard h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.serviceCard p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ─── Products Showcase ─── */
+.productsSection {
+  background: rgba(248, 250, 252, 0.9);
+  border-top: 1px solid var(--biz-border);
+  border-bottom: 1px solid var(--biz-border);
+  position: relative;
+  z-index: 1;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.productCard {
+  background: var(--biz-bg);
+  border: 1px solid var(--biz-border);
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.productCard:hover {
+  border-color: var(--biz-accent);
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.2);
+  transform: scale(1.05);
+}
+
+.productImage {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.productCard h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ─── Methodology / Gantt ─── */
+.gantt {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 900px;
+  position: relative;
+  z-index: 1;
+  margin-top: 3rem;
+}
+
+.ganttRow {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.ganttLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ganttBar {
+  background: var(--biz-surface);
+  border: 1px solid var(--biz-border);
+  height: 30px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.ganttFill {
+  height: 100%;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--biz-accent),
+    var(--biz-accent) 10px,
+    #ea580c 10px,
+    #ea580c 20px
+  );
+  position: absolute;
+  top: 0; left: 0;
+  transition: width 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.ganttPct {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #fff;
+  z-index: 1;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+/* ─── Portfolio ─── */
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.portfolioCard {
+  background: var(--biz-surface);
+  border: 1px solid var(--biz-border);
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.portfolioCard:hover {
+  border-color: var(--biz-accent);
+  background: #f1f5f9;
+  transform: translateY(-5px);
+  box-shadow: 4px 4px 0px var(--biz-accent);
+}
+
+.portfolioCard h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+}
+
+.portfolioMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.portfolioMeta span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  border-bottom: 1px dashed var(--biz-border);
+  padding-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.portfolioMeta strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* ─── Compliance ─── */
+.complianceSection {
+  background: #f1f5f9;
+  border-top: 2px solid var(--biz-accent);
+  padding: 5rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.complianceInner { text-align: center; }
+
+.complianceInner h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+  margin: 0.5rem 0 2.5rem;
+  text-transform: uppercase;
+}
+
+.certRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.certBadge {
+  padding: 0.75rem 2rem;
+  border: 2px solid var(--biz-border);
+  border-radius: 4px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  background: var(--biz-surface);
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.certBadge:hover {
+  border-color: var(--biz-accent);
+  color: var(--biz-accent);
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 0px var(--biz-accent-glow);
+}
+
+/* ─── CTA ─── */
+.ctaSection {
+  background: radial-gradient(circle at center, #ffffff 0%, #f1f5f9 100%);
+  border-top: 1px solid var(--biz-border);
+  padding: 8rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.ctaInner {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.ctaInner h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.ctaInner p {
+  color: var(--text-secondary);
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.ctaBtn {
+  display: inline-block;
+  padding: 1.2rem 3.5rem;
+  background: var(--biz-accent);
+  color: #111;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  border-radius: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.ctaBtn:hover {
+  background: #ea580c;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(234, 88, 12, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .roleGrid { grid-template-columns: 1fr; }
+  .roleImage { height: 350px; }
+  .servicesGrid { grid-template-columns: repeat(2, 1fr); }
+  .productsGrid { grid-template-columns: repeat(2, 1fr); }
+  .portfolioGrid { grid-template-columns: 1fr; }
+  .ganttRow { grid-template-columns: 150px 1fr; }
+}
+
+@media (max-width: 640px) {
+  .servicesGrid { grid-template-columns: 1fr; }
+  .productsGrid { grid-template-columns: 1fr; }
+  .ganttRow { grid-template-columns: 1fr; }
+  .ganttLabel { margin-bottom: 0.5rem; }
+}

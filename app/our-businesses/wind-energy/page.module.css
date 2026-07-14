@@ -1,0 +1,484 @@
+/* ═══ WIND ENERGY PAGE — Expansive Minimalism ═══ */
+
+.page {
+  --accent: #3D9A1A;
+  --accent-glow: rgba(61,154,26,0.25);
+  background: var(--bg-primary);
+}
+
+/* ─── Hero ─── */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 640px;
+  display: flex;
+  align-items: flex-end;
+  margin-top: calc(-1 * var(--nav-height));
+  overflow: hidden;
+}
+
+.heroBg { z-index: 0 !important; filter: saturate(1.2) brightness(1.0); }
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: var(--hero-overlay);
+  z-index: 1;
+}
+
+.turbineSvg {
+  position: absolute;
+  right: 12%;
+  bottom: 12%;
+  z-index: 2;
+  opacity: 0.35;
+}
+
+.turbineSvg g {
+  animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.waveContainer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z' opacity='.15' fill='%233D9A1A'/%3E%3Cpath d='M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-23.84V0Z' opacity='.3' fill='%233D9A1A'/%3E%3Cpath d='M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z' fill='%23FFFFFF'/%3E%3C/svg%3E");
+  background-size: 50% 100%;
+  animation: waveScroll 15s linear infinite;
+  transform: rotate(180deg);
+}
+
+@keyframes waveScroll {
+  0% { transform: rotate(180deg) translateX(0); }
+  100% { transform: rotate(180deg) translateX(-50%); }
+}
+
+.heroContent {
+  position: relative;
+  z-index: 3;
+  padding-bottom: 5rem;
+}
+
+.heroLabel {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.heroTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(3rem, 9vw, 10rem);
+  font-weight: 900;
+  line-height: 0.9;
+  color: var(--text-primary);
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 60px rgba(61,154,26,0.15);
+  margin-bottom: 1rem;
+}
+
+.heroSub {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ─── Intermission ─── */
+.intermission {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.intermissionInner {
+  text-align: center;
+  z-index: 2;
+}
+
+.intermissionInner h2 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--accent);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+/* ─── Intro ─── */
+.introSection { background: var(--bg-secondary); }
+
+.introPull {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.introPull h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.teal { color: var(--accent); }
+
+.introPull p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* ─── Services ─── */
+.servicesSection { 
+  background: var(--bg-tertiary); 
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.servicesSection::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: 
+    linear-gradient(90deg, transparent, rgba(61,154,26,0.02) 20%, transparent 40%),
+    linear-gradient(90deg, transparent 40%, rgba(61,154,26,0.01) 70%, transparent 90%);
+  background-size: 200% 100%;
+  animation: windSweep 15s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes windSweep {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.serviceCard {
+  background: rgba(61,154,26,0.05);
+  border: none; border-left: 2px solid var(--border);
+  border-radius: 0;
+  padding: 2.5rem 2rem;
+  transition: all var(--transition-base);
+}
+
+.serviceCard:hover {
+  border-color: var(--accent);
+  animation: cardFloat 3s ease-in-out infinite alternate;
+}
+
+@keyframes cardFloat {
+  0% { transform: translateY(-6px); }
+  100% { transform: translateY(-15px); }
+}
+
+.svcIcon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.serviceCard h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.serviceCard p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* ─── Products ─── */
+.productsSection {
+  background: #06090c;
+  background-image: radial-gradient(ellipse at bottom, #121a22 0%, #030507 100%);
+  padding: 6rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.productCard {
+  background: rgba(61,154,26,0.03);
+  border: 1px solid rgba(61,154,26,0.15);
+  border-top: 3px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.productCard:hover {
+  background: rgba(61,154,26,0.08);
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.productImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+}
+
+.productImage {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.productCard:hover .productImage {
+  transform: scale(1.05);
+}
+
+.productContent {
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.productIcon {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.productName {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+/* ─── How It Works ─── */
+.howSection {
+  background: var(--bg-secondary);
+  position: relative;
+  padding-bottom: 8rem;
+}
+
+.howSection::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 60px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C50.29,14,103.48,34.12,159.22,46.5,214.61,58.74,269.45,66.6,321.39,56.44Z' fill='%23E8F5E2'/%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center;
+  z-index: 10;
+}
+
+.flowDiagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+.flowStep {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  position: relative;
+}
+
+.flowCircle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(61,154,26,0.08);
+  border: 2px solid rgba(61,154,26,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  transition: all 0.3s;
+}
+
+.flowStep:hover .flowCircle {
+  border-color: var(--accent);
+  transform: scale(1.1);
+}
+
+.flowLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.flowArrow {
+  font-size: 1.5rem;
+  color: rgba(61,154,26,0.35);
+  margin: 0 0.5rem;
+  padding-bottom: 1.5rem;
+}
+
+/* ─── Sustainability ─── */
+.sustainSection {
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  padding: var(--section-pad) 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.sustainInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.sustainInner > div:first-child h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  margin: 1rem 0;
+}
+
+.sustainInner > div:first-child p {
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.sustainStat strong {
+  display: block;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--accent);
+  text-shadow: 0 0 30px var(--accent-glow);
+}
+
+.sustainStat span {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.sustainImage {
+  position: relative;
+  height: 420px;
+  border-radius: 0;
+  overflow: hidden;
+  border: none; border-left: 2px solid var(--border);
+}
+
+/* ─── CTA ─── */
+.ctaSection {
+  background: var(--bg-secondary);
+  padding: var(--section-pad) 0;
+}
+
+.ctaInner {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.ctaInner h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+}
+
+.ctaInner p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.ctaBtn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  border-radius: 0;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.ctaBtn:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .servicesGrid { grid-template-columns: 1fr; }
+  .sustainInner { grid-template-columns: 1fr; }
+  .sustainImage { height: 300px; }
+  .flowDiagram { gap: 1rem; }
+  .flowArrow { display: none; }
+}
+
+@media (max-width: 768px) {
+  .flowDiagram { flex-direction: column; }
+}

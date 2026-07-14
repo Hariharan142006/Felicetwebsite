@@ -1,0 +1,367 @@
+{
+  "hero": {
+    "label": "Workplace Technology Consultancy",
+    "title": "We Build the Future of Workplaces",
+    "sub": "70+ Years of Collective Expertise · 8M+ sq. ft. Delivered · Pan-India"
+  },
+  "stats": [
+    {
+      "value": 8,
+      "suffix": "M+",
+      "label": "sq. ft. Delivered",
+      "prefix": ""
+    },
+    {
+      "value": 70,
+      "suffix": "+",
+      "label": "Years Experience",
+      "prefix": ""
+    },
+    {
+      "value": 100,
+      "suffix": "+",
+      "label": "Projects Completed",
+      "prefix": ""
+    },
+    {
+      "value": 8,
+      "suffix": "",
+      "label": "Business Verticals",
+      "prefix": ""
+    }
+  ],
+  "about": {
+    "headline": "A Team Built on Curiosity, Creativity & Confidence",
+    "accent": "Curiosity, Creativity & Confidence",
+    "para": "We are a dedicated team of designers, engineers and consultants with 70+ years of collective experience in workplace technology and management. Every project is a commitment to excellence.",
+    "bullets": [
+      {
+        "icon": "⚡",
+        "title": "Responsibility",
+        "desc": "Prompt, efficient solutions for complex infrastructural challenges."
+      },
+      {
+        "icon": "🎯",
+        "title": "Approach",
+        "desc": "Every project is unique. Personalised, innovative solutions."
+      },
+      {
+        "icon": "🚀",
+        "title": "Mission",
+        "desc": "Helping clients realise unlimited possibilities in workplace design."
+      }
+    ],
+    "images": [
+      "/about-team.jpg",
+      "/construction-hero.jpg",
+      "/datacenter-hero.jpg"
+    ]
+  },
+  "businesses": [
+    {
+      "href": "/our-businesses/construction",
+      "icon": "🏗️",
+      "title": "Construction",
+      "desc": "Residential, commercial & industrial builds across India.",
+      "tagline": "Residential, Commercial & Industrial",
+      "accent": "#E86C2C",
+      "accentRgb": "232,108,44"
+    },
+    {
+      "href": "/our-businesses/wind-energy",
+      "icon": "💨",
+      "title": "Wind Energy",
+      "desc": "Green power solutions — turbine design, install & O&M.",
+      "tagline": "Clean Power for a Greener India",
+      "accent": "#00D4C8",
+      "accentRgb": "0,212,200"
+    },
+    {
+      "href": "/our-businesses/it-infrastructure",
+      "icon": "🖥️",
+      "title": "IT Infrastructure",
+      "desc": "Cabling, networking, wireless & IP surveillance systems.",
+      "tagline": "Networks Built to Perform",
+      "accent": "#2979FF",
+      "accentRgb": "41,121,255"
+    },
+    {
+      "href": "/our-businesses/data-centers",
+      "icon": "🏦",
+      "title": "Data Centers",
+      "desc": "Tier III design, cooling, power redundancy & colocation.",
+      "tagline": "Precision. Redundancy. Uptime.",
+      "accent": "#00B4D8",
+      "accentRgb": "0,180,216"
+    },
+    {
+      "href": "/our-businesses/av-multimedia",
+      "icon": "🎬",
+      "title": "AV & Multimedia",
+      "desc": "Auditoriums, video walls, control rooms & digital signage.",
+      "tagline": "Every Space, An Experience",
+      "accent": "#C0392B",
+      "accentRgb": "192,57,43"
+    },
+    {
+      "href": "/our-businesses/port",
+      "icon": "⚓",
+      "title": "Port Construction",
+      "desc": "Comprehensive marine engineering, deep-water port development, and terminal expansion services.",
+      "tagline": "Terminals, Dredging & Marine Infrastructure",
+      "accent": "#1E3A8A",
+      "accentRgb": "30,58,138"
+    },
+    {
+      "href": "/our-businesses/industrial-equipment",
+      "icon": "🏭",
+      "title": "Industrial Equipment",
+      "desc": "Premium pneumatic, hydraulic, and electrical equipment alongside comprehensive lifting and safety solutions.",
+      "tagline": "Powering Heavy Duty Operations",
+      "accent": "#B45309",
+      "accentRgb": "180,83,9"
+    },
+    {
+      "href": "/our-businesses/industrial-tools",
+      "icon": "🔧",
+      "title": "Industrial Tools",
+      "desc": "High-performance hand, power, cutting, and precision measurement tools from top global brands.",
+      "tagline": "Precision for Every Task",
+      "accent": "#4B5563",
+      "accentRgb": "75,85,99"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "title": "Greenfield Corporate Campus",
+      "sector": "Construction",
+      "location": "Chennai",
+      "img": "/construction-hero.jpg"
+    },
+    {
+      "title": "Offshore Wind Farm OEM",
+      "sector": "Wind Energy",
+      "location": "Gujarat",
+      "img": "/wind-hero.jpg"
+    },
+    {
+      "title": "Tier III Data Center Build",
+      "sector": "Data Centers",
+      "location": "Hyderabad",
+      "img": "/datacenter-hero.jpg"
+    },
+    {
+      "title": "Executive Boardroom AV",
+      "sector": "AV & Multimedia",
+      "location": "Bangalore",
+      "img": "/av-hero.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Felicet transformed our corporate headquarters into a next-generation smart workspace. Their IT infrastructure and AV integration was flawless.",
+      "name": "Ramesh K.",
+      "role": "CTO, Global FinTech Corp"
+    },
+    {
+      "quote": "From blueprint to handover, the construction management team delivered ahead of schedule with zero quality compromises.",
+      "name": "Priya Nair",
+      "role": "Head of Facilities, MedTech India"
+    },
+    {
+      "quote": "Our wind farm project was handled with exceptional technical expertise and professionalism. The team's experience truly shows.",
+      "name": "Dr. Suresh Pillai",
+      "role": "Director, GreenPower Solutions"
+    },
+    {
+      "quote": "The data center they designed for us has achieved 99.99% uptime since commissioning. Outstanding engineering.",
+      "name": "Anand Sharma",
+      "role": "VP Infrastructure, E-Commerce Giant"
+    }
+  ],
+  "aboutUs": {
+    "hero": {
+      "title": "Shaping the Future",
+      "accent": "One Workspace at a Time",
+      "img": "/about-team.jpg"
+    },
+    "timeline": [
+      {
+        "level": "Foundation (2000)",
+        "title": "Felicet Founded",
+        "desc": "Established in Chennai with a vision to transform workplace technology across India."
+      },
+      {
+        "level": "Ground Floor (2005)",
+        "title": "IT Infrastructure Expansion",
+        "desc": "Scaled structured cabling and networking services to 20+ enterprise clients."
+      },
+      {
+        "level": "First Floor (2010)",
+        "title": "AV & Data Center Launch",
+        "desc": "Launched dedicated AV systems and data center design verticals."
+      },
+      {
+        "level": "Second Floor (2015)",
+        "title": "Wind Energy Division",
+        "desc": "Entered renewable energy with wind farm design and O&M services in North India."
+      },
+      {
+        "level": "Third Floor (2018)",
+        "title": "Uttarakhand Office",
+        "desc": "Opened North India operations base to serve the growing infrastructure market."
+      },
+      {
+        "level": "Rooftop (2023)",
+        "title": "8M+ sq. ft. Delivered",
+        "desc": "Crossed a landmark milestone of 8 million sq. ft. of workspace transformation."
+      }
+    ],
+    "teamMembers": [
+      {
+        "name": "Arjun Krishnamurthy",
+        "title": "Founder & CEO",
+        "initials": "AK",
+        "color": "#4F8EF7"
+      },
+      {
+        "name": "Deepa Raghunathan",
+        "title": "Director, IT Infrastructure",
+        "initials": "DR",
+        "color": "#00D4C8"
+      },
+      {
+        "name": "Vikram Nair",
+        "title": "Head, Data Centers",
+        "initials": "VN",
+        "color": "#E86C2C"
+      },
+      {
+        "name": "Priya Sundaram",
+        "title": "Lead AV Consultant",
+        "initials": "PS",
+        "color": "#C0392B"
+      },
+      {
+        "name": "Rajan Mehta",
+        "title": "Director, Construction",
+        "initials": "RM",
+        "color": "#3A7BD5"
+      },
+      {
+        "name": "Kavya Iyer",
+        "title": "Wind Energy Specialist",
+        "initials": "KI",
+        "color": "#00B4D8"
+      }
+    ],
+    "values": [
+      {
+        "key": "responsibility",
+        "label": "Responsibility",
+        "icon": "⚡",
+        "heading": "Built on Accountability",
+        "text": "We provide prompt, efficient workplace design solutions for companies with complex infrastructural challenges. Every commitment we make is a promise we keep — on time, on budget, and above specification.",
+        "points": [
+          "100% project completion rate",
+          "Dedicated project manager per engagement",
+          "ISO-aligned quality processes"
+        ]
+      },
+      {
+        "key": "approach",
+        "label": "Approach",
+        "icon": "🎯",
+        "heading": "Every Project is Unique",
+        "text": "We dont believe in templates. Every project begins with a deep discovery phase — understanding your space, your people, and your ambitions. We then craft personalised, innovative solutions that fit your exact reality.",
+        "points": [
+          "Consultative discovery sessions",
+          "Technology-agnostic design",
+          "Iterative prototyping & reviews"
+        ]
+      },
+      {
+        "key": "mission",
+        "label": "Mission",
+        "icon": "🚀",
+        "heading": "Unlimited Possibilities",
+        "text": "Our mission is to help clients realise unlimited possibilities in workplace design. We believe a well-designed workspace is a business superpower — improving productivity, culture, and competitive advantage.",
+        "points": [
+          "Smart building integration",
+          "Future-ready infrastructure",
+          "Sustainable technology choices"
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "items": [
+      {
+        "title": "The Future Office",
+        "img": "/uploads/1783431373342-Screenshot-2026-07-07-184811.png"
+      },
+      {
+        "title": "MLCP",
+        "img": "/uploads/1783431381147-Screenshot-2026-07-07-184827.png"
+      },
+      {
+        "title": "Boundary Wall",
+        "img": "/uploads/1783431388818-Screenshot-2026-07-07-184909.png"
+      },
+      {
+        "title": "Piling work in progress",
+        "img": "/uploads/1783431394861-Screenshot-2026-07-07-184931.png"
+      },
+      {
+        "title": "MLCP-II",
+        "img": "/uploads/1783431403820-Screenshot-2026-07-07-184946.png"
+      },
+      {
+        "title": "RPF Buliding",
+        "img": "/uploads/1783431411587-Screenshot-2026-07-07-185019.png"
+      }
+    ]
+  },
+  "contact": {
+    "hero": {
+      "title": "Let's Talk.",
+      "sub": "Tell us about your project. We'll get back within 24 hours."
+    },
+    "offices": [
+      {
+        "city": "Chennai",
+        "badge": "HQ",
+        "icon": "🏢",
+        "details": [
+          {
+            "icon": "📞",
+            "text": "044-48520575",
+            "link": "tel:04448520575"
+          },
+          {
+            "icon": "📱",
+            "text": "9790904987",
+            "link": "tel:9790904987"
+          },
+          {
+            "icon": "✉️",
+            "text": "sales@felicet.com",
+            "link": "mailto:sales@felicet.com"
+          }
+        ]
+      },
+      {
+        "city": "Uttarakhand",
+        "badge": "",
+        "icon": "🏔️",
+        "details": [
+          {
+            "icon": "📍",
+            "text": "North India Operations",
+            "link": ""
+          }
+        ]
+      }
+    ]
+  }
+}

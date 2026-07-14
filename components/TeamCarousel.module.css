@@ -1,0 +1,157 @@
+.carouselContainer {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.carouselTrack {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.carouselItem {
+  position: absolute;
+  width: 320px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+}
+
+.teamCard {
+  width: 100%;
+  height: 100%;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  justify-content: center;
+}
+
+.teamAvatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  border: 2px dashed var(--member-color, var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+.teamAvatar span {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--member-color, var(--accent));
+  text-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+.teamInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.teamName {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.04em;
+}
+
+.teamTitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.teamLinkedIn {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.05);
+  padding: 0.8rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.teamLinkedIn:hover {
+  color: var(--member-color, var(--accent));
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-3px);
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 60px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 30;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 50%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.navBtn:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.navBtn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.prevBtn { left: 3rem; }
+.prevBtn svg { margin-right: 4px; }
+.nextBtn { right: 3rem; }
+.nextBtn svg { margin-left: 4px; }
+
+@media (max-width: 1024px) {
+  .carouselItem { width: 280px; height: 360px; }
+  .teamAvatar { width: 100px; height: 100px; }
+}
+
+@media (max-width: 768px) {
+  .carouselContainer { height: 450px; }
+  .carouselItem { width: 240px; height: 320px; }
+  .navBtn { width: 45px; height: 45px; }
+  .prevBtn { left: 1rem; }
+  .nextBtn { right: 1rem; }
+}
