@@ -26,9 +26,12 @@ const phases = [
 const certs = ['ISO 14001:2015', 'ISO 45001:2018', 'MARPOL Compliant', 'Coastal Regulation Zone', 'ISPS Code'];
 
 const portfolio = [
-  { title: 'Deep Water Container Terminal', client: 'Global Ports Inc.', value: '₹1200 Cr', duration: '36 months', location: 'Mundra' },
-  { title: 'Liquid Cargo Berth', client: 'National Oil Co.', value: '₹450 Cr', duration: '20 months', location: 'Kandla' },
-  { title: 'Capital Dredging Project', client: 'Port Authority', value: '₹320 Cr', duration: '12 months', location: 'Chennai' },
+  { title: 'Adani Kattupalli Port', client: 'Adani Ports', location: 'Kattupalli' },
+  { title: 'Cuddalore Port', client: 'Port Authority', location: 'Cuddalore' },
+  { title: 'Vizhinjam Port', client: 'Adani Ports', location: 'Vizhinjam' },
+  { title: 'Ennore Port', client: 'Kamarajar Port Ltd', location: 'Ennore' },
+  { title: 'Port of Singapore', client: 'PSA International', location: 'Singapore' },
+  { title: 'Dubai Ports', client: 'DP World', location: 'Dubai' },
 ];
 
 export default function PortConstructionPage() {
@@ -149,8 +152,6 @@ export default function PortConstructionPage() {
                 <h3>{proj.title}</h3>
                 <div className={styles.portfolioMeta}>
                   <span>Client: <strong>{proj.client}</strong></span>
-                  <span>Value: <strong style={{ color: 'var(--biz-accent)' }}>{proj.value}</strong></span>
-                  <span>Duration: <strong>{proj.duration}</strong></span>
                   <span>Location: <strong>{proj.location}</strong></span>
                 </div>
               </motion.div>
